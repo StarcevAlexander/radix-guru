@@ -1,6 +1,6 @@
 [package]
 name = "radix-guru"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "Radix UI-style headless state primitives for Rust - controlled and uncontrolled Dialog, Popover, Tooltip and DropdownMenu open state, rovingTabIndex Tabs and ToggleGroup, Select open/highlight navigation, Checkbox tri-state and generated data-state/aria attributes. Zero dependencies."
 license = "MIT OR Apache-2.0"
